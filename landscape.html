@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More Information</title>
+    <link rel="stylesheet" href="./landscape.css" type="text/css" media="all">
+</head>
+<body>
+    
+<!--Navigation Bar-->
+            
+    <nav class="bx navbar">
+        <div class="header-logo">
+            <a href="./index.html"><img src="./Pushpa-Images/pushpa_logo.ico" alt="Pushpa's Logo"></a>
+        </div>
+        <div class="header-title">
+            <span>Pushpa PrimeScape Tanzania</span>
+        </div>
+        <div class="header-link">
+            <a href="./index.html">Home</a>
+            <a href="./shop.html">Shop Now</a>
+            <a href="./services.html">Our Services</a>
+            <a href="./signup.html">Sign Up</a>
+        </div>
+    </nav>
+
+    <!--Main Contents-->
+
+    <div class="container-ds ds">
+        <div class="main serving-ds">
+            <h1>Serving your neighborhood</h1>
+            <p>We are dedicated to providing top-notch landscaping services to our local community,
+                ensuring that every project we undertake enhances the beauty and functionality of your outdoor spaces.
+                If you're near nearby, we've got you covered.
+            </p>    
+            <p>Not sure if we cover your area?
+                Contact us, and we'll let you know.</p>
+        </div>
+
+        <section class="preview">
+            <div class="main preview-ds">
+                <div class="slider">
+                    <img src="./Pushpa-Images/IMG_2038.JPG" id="slider-1" alt="outdoor landscape" />
+                    <img src="./Pushpa-Images/IMG_2186.JPG" id="slider-2" alt="">
+                    <img src="./Pushpa-Images/IMG_2184.JPG" id="slider-3" alt="">
+                    <img src="./Pushpa-Images/IMG_2180.JPG" id="slider-4" alt="">
+                    <img src="./Pushpa-Images/IMG_2181 2.JPG" id="slider-5" alt="">
+                </div>
+
+                <div class="slider-nav">
+                    <a href="#slider-1"></a>
+                    <a href="#slider-2"></a>
+                    <a href="#slider-3"></a>
+                    <a href="#slider-4"></a>
+                    <a href="#slider-5"></a>
+                </div>
+            </div>
+        </section>
+
+        <div class="main schedule-ds">
+            <h1>Schedule your Service</h1>
+            <p>Pick a time that works for you. </p>
+            <p>
+                Choose your service, select a date, and we'll take care of the rest. <br />
+                Our team will arrive on time and ready to transform your outdoor space.
+            </p>
+        </div>
+
+        <div class="main enroll-ds">
+            <form class="enroll-form" action="submit_form.php" method="POST">
+
+                <label for="full-name">Full Name: </label>
+                <input type="text" id="full-name" name="full-name" required>
+
+                <label for="address">Address/Region: </label>
+                <input type="text" id="address" name="address" required>
+
+                <label for="district">District: </label>
+                <input type="text" id="district" name="district" required>
+
+                <label for="service-date">Date of Service: </label>
+                <input type="date" id="service-date" name="service-date" required >
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <button type="submit">Confirm Booking</button>
+            </form>
+        </div>
+    </div> 
+
+    <!--Footer-->
+
+    <footer class="bx-footer">
+            <div> © 2021—2026 | Pushpa PrimeScape Tanzania</div>
+    </footer>
+</body>
+</html>

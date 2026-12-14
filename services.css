@@ -1,8 +1,52 @@
 body {
     background-color: #fff; 
     text-align: center;
+}
+
+/* Navbar Part */
+
+.navbar {
+    display: flex;
+    color: #1b1d19;
+    background-size: auto;
+    background-attachment: fixed;
+    padding: 0px;
+    align-items: center;
+    margin-inline-start: 2px;
+    flex-wrap: wrap;
+}
+
+.header-title > span {
+    margin-left: 200px;
+    font-family: 'roboto', arial;
+    font-size: 1.5rem;
+}
+
+.header-logo img {
+    width: 150px;
+    height: 150px;
+    margin-right: auto;
+    border-radius: 15px;
+}
+
+.header-link {
+    display: flex;
+    margin-left: auto;
+    padding: 0px 20px 0px 0px; 
+}
+
+.header-link a {
+    text-decoration: none;
+    color: #1b1b19;
+    font-size: 18px;
+    padding: 10px;
     font-family: 'Roboto', arial;
 }
+
+.header-link a:hover {
+    color: #9D7651;
+}
+
 
 /* Our-services */
 
@@ -53,17 +97,11 @@ body {
 
 /* services-details */
 
-.services-details h1 {
-    font-size: 2rem;
-    margin-bottom: 1rem;
-    color: #1b1b19;
-}
-
 .services-details {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    background-color: #FFFFF0;
+    background: linear-gradient(to top, #fffff0, #fff);
     margin: 0%;
 }
 

@@ -8,12 +8,29 @@
 </head>
 <body>
 
+    <!--Navigation Bar-->
+            
+    <nav class="bx navbar">
+        <div class="header-logo">
+            <a href="./index.html"><img src="./Pushpa-Images/pushpa_logo.ico" alt="Pushpa's Logo"></a>
+        </div>
+        <div class="header-title">
+            <span>Pushpa PrimeScape Tanzania</span>
+        </div>
+        <div class="header-link">
+            <a href="./index.html">Home</a>
+            <a href="./workshop.html">Shop Now</a>
+            <a href="./services.html">Our Services</a>
+            <a href="./signup.html">Sign Up</a>
+        </div>
+        </nav>
+
     <!--Sign Up Form-->
 
     <div class="signup-container">
         <h1>Sign Up</h1>
         <form action="signup.php" method="post">
-            <fieldset>
+            <fieldset class="demographic-dt personal-info">
                 <legend>Personal Information</legend>
                 <label for="first-name">First Name: </label>
                 <input type="text" id="first-name" name="first-name" required>
@@ -28,7 +45,7 @@
                 <input type="date" id="birth-date" name="birth-date" required>
             </fieldset>
             
-            <fieldset>
+            <fieldset class="demographic-dt contact-info">
                 <legend>Contact Information & Physical Address</legend>
                 <label for="phone">Phone Number: </label>
                 <input type="text" id="phone" name="phone" required placeholder="E.g., 0***">
@@ -40,7 +57,7 @@
                 <input type="text" id="address" name="address">
             </fieldset>
 
-            <fieldset>
+            <fieldset class="demographic-dt account-info">
                 <legend>Account Information</legend>
                 <label for="username">Username: </label>
                 <input type="text" id="username" name="username" required placeholder="@someone">
@@ -56,10 +73,11 @@
             <label for="favorite-color">Pick your Favorite Color: </label>
             <input type="color" id="favorite-color" name="favorite-color" value="#9D7651">
 
-            <label for="terms" class="terms">Terms & Conditions</label>
+            <div class="terms-container">
             <input type="checkbox" id="terms" name="terms" required>
-            <span>I agree to the terms and condition.</span>
-
+            <label for="terms" class="terms">I agree to the Terms & Conditions</label>
+            </div>
+            
             <button type="submit">Submit</button>
         </form>
     </div>
